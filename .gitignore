@@ -1,0 +1,46 @@
+__pycache__/
+*.pyc
+*.bak
+*.bak2
+*.bak3
+.env
+.DS_Store
+app/vo-config.json
+app/default-office-config.json.bak
+.work/
+node_modules/
+.pytest_cache/
+
+# Office data folders (plain-Python installs: VO_STATUS_DIR) and backups
+/vo-data/
+/vo-data-*/
+/data/
+*.tgz
+
+# OpenClaw and Hermes provider layer state (lives in the data folder; never in the repo)
+provider-layer.key
+app/provider-layer/data/
+*.pre-pl
+*.pre-hp
+next.db
+next.db-*
+
+# Logs
+*.log
+logs/
+
+# Private runtime state and local credentials
+vo-data/
+**/data/
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite-*
+*.db
+*.key
+*.pem
+app/vo-config.json
+app/license.json
+node_modules/
+__pycache__/
