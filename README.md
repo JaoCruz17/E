@@ -2,6 +2,10 @@
 
 Escritório virtual com frontend e backend Python, editor integrado e terminal PolyWeather com carteira **simulada**.
 
+## Deploy Render + Vercel
+
+Veja [DEPLOY.md](DEPLOY.md). O Render executa o escritório completo protegido por senha; a Vercel serve uma página de entrada. Configuração de demonstração gratuita, com armazenamento efêmero e sem garantia de manter carteira/estado.
+
 ## Terminal PolyWeather
 
 - Gamma: descoberta de eventos, parâmetros de taxas e resultados finais.

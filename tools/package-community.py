@@ -8,6 +8,8 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 ADDITIONS = [
+    'DEPLOY.md', 'render.yaml', 'vercel.json', 'app/start-render.py',
+    'deploy/vercel/build.mjs', 'tests/test_render_bootstrap.py',
     'app/community-editor.html', 'app/community-editor.css', 'app/community-editor.js',
     'app/community-catalog.json', 'app/COMMUNITY-EDITOR.md', 'GUIA-PERSONALIZACAO.md',
     'tools/run-community.sh', 'tools/package-community.py', 'tests/test_community_editor.py',

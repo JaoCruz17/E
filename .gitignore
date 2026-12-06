@@ -44,3 +44,7 @@ app/vo-config.json
 app/license.json
 node_modules/
 __pycache__/
+
+# Generated Vercel entry-page output
+deploy/vercel/public/
+.vercel/

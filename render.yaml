@@ -1,0 +1,23 @@
+# Free demonstration only. No disk, paid resources or data durability configured.
+services:
+  - type: web
+    name: e-office-demo
+    runtime: docker
+    plan: free
+    dockerContext: ./app
+    dockerfilePath: ./app/Dockerfile
+    dockerCommand: python3 /app/start-render.py
+    healthCheckPath: /health
+    envVars:
+      - key: OFFICE_DEMO_PASSCODE
+        sync: false
+      - key: VO_STATUS_DIR
+        value: /tmp/office-demo
+      - key: VO_CONFIG
+        value: /tmp/office-demo/vo-config.json
+      - key: VO_OPENCLAW_PATH
+        value: /tmp/office-demo/openclaw
+      - key: VO_OPENCLAW_BROWSER_TRANSPORT
+        value: proxy
+      - key: PYTHONUNBUFFERED
+        value: "1"
